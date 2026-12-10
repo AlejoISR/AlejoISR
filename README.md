@@ -10,7 +10,7 @@
 
 </div>
 
-### ¡Hola! 👋
+### ¡Hola! 👋 https://www.linkedin.com/in/alejandro-iordache/
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AlejoISR&label=Visitas%20al%20perfil&color=8b5cf6&style=flat" alt="Visitas al perfil" />
