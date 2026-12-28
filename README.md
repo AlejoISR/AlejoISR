@@ -58,7 +58,19 @@
 
 ### stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,threejs,unity,py,java,postgres,docker,vitest,html,css,git,vscode&theme=dark&perline=8">
-  <img alt="Stack tecnológico" src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,threejs,unity,py,java,postgres,docker,vitest,html,css,git,vscode&theme=light&perline=8" height="90">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/ts-dark.svg"><img alt="TypeScript" title="TypeScript" src="./assets/stack/ts-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/js-dark.svg"><img alt="JavaScript" title="JavaScript" src="./assets/stack/js-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/react-dark.svg"><img alt="React" title="React" src="./assets/stack/react-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nodejs-dark.svg"><img alt="Node.js" title="Node.js" src="./assets/stack/nodejs-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/express-dark.svg"><img alt="Express" title="Express" src="./assets/stack/express-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/threejs-dark.svg"><img alt="Three.js" title="Three.js" src="./assets/stack/threejs-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/unity-dark.svg"><img alt="Unity" title="Unity" src="./assets/stack/unity-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/py-dark.svg"><img alt="Python" title="Python" src="./assets/stack/py-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/java-dark.svg"><img alt="Java" title="Java" src="./assets/stack/java-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/postgres-dark.svg"><img alt="PostgreSQL" title="PostgreSQL" src="./assets/stack/postgres-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/docker-dark.svg"><img alt="Docker" title="Docker" src="./assets/stack/docker-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vitest-dark.svg"><img alt="Vitest" title="Vitest" src="./assets/stack/vitest-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/html-dark.svg"><img alt="HTML" title="HTML" src="./assets/stack/html-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/css-dark.svg"><img alt="CSS" title="CSS" src="./assets/stack/css-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/git-dark.svg"><img alt="Git" title="Git" src="./assets/stack/git-light.svg" height="40"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vscode-dark.svg"><img alt="VS Code" title="VS Code" src="./assets/stack/vscode-light.svg" height="40"></picture>
