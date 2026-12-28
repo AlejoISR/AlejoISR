@@ -7,29 +7,38 @@
   </a>
 </div>
 
+<br/>
+
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/summary-dark.svg">
-  <img src="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/summary-light.svg" width="400" alt="Estadísticas de GitHub">
+  <img src="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/summary-light.svg" width="390" alt="Estadísticas de GitHub">
 </picture>
+&nbsp;&nbsp;&nbsp;&nbsp;
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/languages-dark.svg">
-  <img src="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/languages-light.svg" width="400" alt="Lenguajes más usados">
+  <img src="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/languages-light.svg" width="390" alt="Lenguajes más usados">
 </picture>
 </p>
+
+<br/>
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/about-dark.svg">
-  <img src="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/about-light.svg" width="400" alt="Sobre mí">
+  <img src="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/about-light.svg" width="390" alt="Sobre mí">
 </picture>
+&nbsp;&nbsp;&nbsp;&nbsp;
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/streaks-dark.svg">
-  <img src="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/streaks-light.svg" width="400" alt="Rachas en GitHub">
+  <img src="https://raw.githubusercontent.com/AlejoISR/AlejoISR/cards/streaks-light.svg" width="390" alt="Rachas en GitHub">
 </picture>
 </p>
 <!-- cool-readme:end -->
+
+<br/>
 
 - 💖 Apasionado por **TypeScript**, **React**, **Node.js** y los proyectos interactivos en **3D / XR**
 - 🪰 Construyendo **[NeuroFly-XR](https://github.com/AlejoISR/neurofly-xr)**, una simulación neuronal interactiva de una mosca donde distintas zonas cerebrales se activan en tiempo real según los estímulos
