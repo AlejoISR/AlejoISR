@@ -56,6 +56,16 @@
 
 <br/>
 
+### actividad
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><img alt="actividad" src="./assets/stats-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ghstats-dark.svg"><img alt="estadísticas de github" src="./assets/ghstats-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"><img alt="lenguajes" src="./assets/langs-light.svg" width="100%"></picture>
+
+<br/>
+
 ### stack
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/ts-dark.svg"><img alt="TypeScript" title="TypeScript" src="./assets/stack/ts-light.svg" height="40"></picture>&nbsp;
