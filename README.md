@@ -1,4 +1,13 @@
 <div align="center">
+  <a href="https://github.com/AlejoISR/AlejoISR">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
+      <img alt="Perfil de GitHub de Alejandro (AlejoISR)" src="./light_mode.svg">
+    </picture>
+  </a>
+</div>
+
+<div align="center">
 
 <!-- Cabecera animada -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:7c3aed,100:ec4899&height=210&section=header&text=Alejandro&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desarrollador%20Full-Stack%20-%20TypeScript,%20React,%20Node.js%20y%20XR&descAlignY=58&descSize=19" alt="Cabecera" />
