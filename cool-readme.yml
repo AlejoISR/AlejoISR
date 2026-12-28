@@ -1,0 +1,31 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: AlejoISR
+show: [summary, languages, about, streaks]
+count:
+  private: false
+  orgs: true
+look:
+  style: floating
+  color: github
+  animations: true
+  background: none
+cards:
+  summary:
+    ring: github
+  languages:
+    title: Lenguajes mas usados
+    count: 6
+    other: false
+  about:
+    title: Sobre mi
+    headline: "Hola, soy *Alejandro*"
+    lines:
+      - "Full-Stack con *TypeScript*, *React* y *Node.js*"
+      - "Simulacion neuronal 3D/XR con *NeuroFly-XR*"
+      - "APIs limpias con *PostgreSQL*, *Docker* y *JWT*"
+    facts:
+      "Ubicacion": "Espana"
+      "Stack": "TS, React, Node, Python, XR"
+      "Idiomas": "Espanol, Ingles, Rumano"
+  streaks:
+    title: Rachas
